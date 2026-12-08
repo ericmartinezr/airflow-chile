@@ -1,2 +1,4 @@
+postgres:
+  tag: '17'
 project:
-    name: airflow-chile
+  name: airflow-chile
